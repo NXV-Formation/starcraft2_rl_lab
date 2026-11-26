@@ -1,3 +1,5 @@
+
+
 # Reinforcement learning with StarCraft II - pySC2
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NXV-Formation/starcraft2_rl_lab/blob/main/Try_your_first_pySC2_agent.ipynb)
@@ -14,8 +16,7 @@ The frames are displayed live in a notebook cell (screen on the left, minimap on
 
 See an illustration below:
 
-[![pysc2 agent](https://raw.githubusercontent.com/NXV-Formation/starcraft2_rl_lab/main/images/pysc2_agent.png)](https://raw.githubusercontent.com/NXV-Formation/starcraft2_rl_lab/main/images/pysc2_agent.mp4)
-
+https://github.com/user-attachments/assets/c3d02666-ec7d-4135-b450-a73a5c760014
 
 
 
