@@ -13,7 +13,7 @@ pySC2 does not give the agent raw pixels: it exposes the game state as feature l
 The frames are displayed live in a notebook cell (screen on the left, minimap on the right) and saved as an mp4 replay. You therefore see the game as the agent perceives it, which makes it easy to connect observations, actions and rewards. 
 
 See an illutastion below:
-![pysc2_agent](https://raw.githubusercontent.com/NXV-Formation/starcraft2_rl_lab/main/images/pysc2_agent.mp4)
+https://raw.githubusercontent.com/NXV-Formation/starcraft2_rl_lab/main/images/pysc2_agent.mp4
 
 
 
