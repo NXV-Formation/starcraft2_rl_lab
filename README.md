@@ -14,7 +14,7 @@ The frames are displayed live in a notebook cell (screen on the left, minimap on
 
 See an illustration below:
 
-[![pysc2 agent]()](https://raw.githubusercontent.com/NXV-Formation/starcraft2_rl_lab/main/images/pysc2_agent.mp4)
+[![pysc2 agent](https://raw.githubusercontent.com/NXV-Formation/starcraft2_rl_lab/main/images/pysc2_agent.png)](https://raw.githubusercontent.com/NXV-Formation/starcraft2_rl_lab/main/images/pysc2_agent.mp4)
 
 
 
